@@ -1,0 +1,2 @@
+[Hematopoietic Cytokines](https://cell.creative-bioarray.com/hematopoietic-cytokines.html) are a class of protein molecules that are produced in the body and regulate the hematopoietic process. Hematopoietic cytokines are used in biology primarily to promote or improve hematopoiesis and are commonly used to treat anemia, reduce chemotherapy-induced hematocrit, and aid in hematopoietic stem cell transplantation.
+
